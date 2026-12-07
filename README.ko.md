@@ -26,7 +26,7 @@ embed-ab --version
 ```bash
 git clone https://github.com/LeeGyeongPil/embed-ab && cd embed-ab
 uv sync
-uv run embed-ab --version      # embed-ab 0.2.0
+uv run embed-ab --version      # embed-ab 0.2.2
 ```
 
 ## 빠르게 시작하기

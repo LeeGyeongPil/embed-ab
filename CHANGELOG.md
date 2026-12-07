@@ -3,6 +3,13 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+## [0.2.2] - 2026-12-07
+
+### Security
+- Bump transitive filelock to 4.3.3 in `uv.lock` (GHSA-jcf5-mpj4-xfg8, GHSA-gvhc-qmqx-22pq, GHSA-69rv-9gxw-r2jh).
+
 ## [0.2.1] - 2026-11-18
 
 ### Fixed
